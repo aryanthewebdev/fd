@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friendship Day Special</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fredoka:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    .font-fredoka { font-family: 'Fredoka', sans-serif; }
+    .font-lora { font-family: 'Lora', serif; }
+    .font-dancing { font-family: 'Dancing Script', cursive; }
+    
+    .bg-presentation-stripes {
+      background: repeating-linear-gradient(
+        90deg,
+        #fef6eb,
+        #fef6eb 50px,
+        #fce4ec 50px,
+        #fce4ec 100px
+      );
+    }
+
+    .text-bubbly-red {
+      color: #d85558;
+      text-shadow: 2px 2px 0px rgba(255,255,255,0.8), -1px -1px 0px rgba(255,255,255,0.8), 1px -1px 0px rgba(255,255,255,0.8), -1px 1px 0px rgba(255,255,255,0.8), 1px 1px 0px rgba(255,255,255,0.8);
+    }
+    
+    .pixel-border {
+      border: 4px solid #b4a5b4;
+      box-shadow: 
+        inset -4px -4px 0px 0px rgba(0,0,0,0.1),
+        inset 4px 4px 0px 0px rgba(255,255,255,0.5);
+    }
+  </style>
+</head>
+<body class="h-screen w-full overflow-hidden bg-[#1a1a1a] flex items-center justify-center font-fredoka m-0">
+
+  <!-- Main Presentation Window -->
+  <div class="relative w-full max-w-6xl h-[100dvh] sm:h-[80vh] sm:rounded-2xl overflow-hidden shadow-2xl bg-presentation-stripes border-4 border-white/20">
+    
+    <!-- Background Stars -->
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" id="stars-container"></div>
+
+    <!-- SLIDER CONTAINER (7 Slides) -->
+    <div id="slider" class="h-full flex transition-transform duration-700 ease-in-out z-10 relative" style="width: 700%;">
+      
+      <!-- ================= SLIDE 1: Notification ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-8 shrink-0">
+        <h1 class="text-5xl md:text-7xl font-bold mb-10 transform -rotate-2 text-bubbly-red tracking-wide z-10 text-center">
+          you have a notification!
+        </h1>
+        
+        <div class="relative bg-[#f8a1c6] w-64 h-96 rounded-[3rem] p-3 shadow-xl border-[6px] border-[#f48fb1] z-10">
+          <div class="bg-[#fef2f6] w-full h-full rounded-[2.5rem] flex flex-col items-center justify-center relative shadow-inner">
+            <div class="relative mb-8">
+              <!-- Mail Icon SVG -->
+              <svg class="w-24 h-24 text-[#f48fb1]" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            
+            <button onclick="nextSlide()" class="bg-white text-gray-700 font-bold py-2 px-6 rounded-full shadow-md flex items-center gap-2 hover:bg-gray-50 active:scale-95 transition-all text-sm uppercase tracking-wider cursor-pointer">
+              click me
+            </button>
+          </div>
+        </div>
+
+        <!-- Stickers Slide 1 -->
+        <div class="absolute left-8 bottom-12 md:left-20 md:bottom-20 w-36 h-36 z-20">
+          <img src="../Happy%20Dance%20Sticker%20by%20Yukster.gif" alt="Dance Cat Sticker" class="w-full h-full object-contain">
+        </div>
+        <div class="absolute right-8 bottom-12 md:right-20 md:bottom-20 w-36 h-36 z-20">
+          <img src="../Happy%20Happy%20Sticker%20Sticker%20by%20Japan.gif" alt="Happy Cat Sticker" class="w-full h-full object-contain">
+        </div>
+      </div>
+
+      <!-- ================= SLIDE 2: Dictionary ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-8 shrink-0">
+        <h1 class="text-4xl md:text-6xl font-bold mb-12 text-bubbly-red tracking-wider z-10 text-center">
+          Happy Friendship Day
+        </h1>
+        
+        <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16 w-full max-w-5xl z-10">
+          <!-- Photo Frame -->
+          <div class="w-64 h-64 md:w-80 md:h-80 rounded-[40%] bg-white border-[14px] border-[#c4d69aff] flex items-center justify-center shadow-xl relative transform -rotate-2 overflow-hidden">
+            <img src="../IMG-20260720-WA0032.jpg" alt="Ashi's Photo" class="w-full h-full object-cover">
+          </div>
+
+          <!-- Dictionary Box -->
+          <div class="bg-white p-8 md:p-10 rounded-xl shadow-lg max-w-md w-full relative">
+            <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mb-1 font-lora">friends</h2>
+            <p class="text-gray-500 text-lg mb-4 font-lora italic">[frend] • noun</p>
+            <p class="text-gray-700 leading-relaxed text-base md:text-lg font-lora">
+              People who know how weird you are and don't judge you for it. 
+              People who can make you laugh till tears run down your face. 
+              Your irreplaceable group that means the world to you. 
+              The best thing you can have and the best thing you can be.
+            </p>
+            
+            <button onclick="nextSlide()" class="absolute right-[-20px] top-1/2 transform -translate-y-1/2 bg-white text-red-500 rounded-full p-3 shadow-lg hover:scale-110 transition-transform cursor-pointer">
+              ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- Glasses Cat Sticker -->
+        <div class="absolute right-4 bottom-4 md:right-16 md:bottom-12 w-36 h-36 z-20">
+          <img src="../Sticker%20%E3%81%AD%E3%81%93%20Sticker%20by%20Japan.gif" alt="Glasses Cat Sticker" class="w-full h-full object-contain">
+        </div>
+      </div>
+
+      <!-- ================= SLIDE 3: Loading ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-8 shrink-0">
+        <h1 class="text-4xl md:text-6xl font-bold mb-16 text-bubbly-red tracking-wide z-10 text-center">
+          Lifetime Bestie Award
+        </h1>
+        
+        <div class="flex flex-col items-center z-10 mb-20 w-full max-w-md">
+          <div class="flex items-center w-full gap-4 relative">
+            <div class="w-full h-12 bg-white pixel-border rounded-sm relative overflow-hidden">
+              <div id="loading-bar" class="h-full bg-[#dca8e5] transition-all duration-100 ease-linear w-0"></div>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-600 font-bold tracking-widest uppercase text-sm">Loading...</p>
+        </div>
+
+        <div class="absolute left-8 bottom-24 md:left-24 w-36 h-36 rounded-full flex items-center justify-center z-20 relative overflow-hidden bg-white/50 border-2 border-pink-200 p-2">
+          <img src="../Sticker%20%E3%81%AD%E3%81%93%20Sticker%20by%20Japan%20(1).gif" alt="Cat Sticker" class="w-full h-full object-contain">
+        </div>
+        
+        <div class="absolute right-8 bottom-8 md:right-24 w-36 h-36 rounded-full flex items-center justify-center z-20 overflow-hidden bg-white/50 border-2 border-pink-200 p-2">
+          <img src="../Cat%20Sticker.gif" alt="Cat Sticker" class="w-full h-full object-contain">
+        </div>
+      </div>
+
+      <!-- ================= SLIDE 4: Certificate ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-4 md:p-12 shrink-0">
+        <div class="bg-[#f9d7e5] w-full max-w-4xl p-4 md:p-6 shadow-2xl relative z-10">
+          <div class="bg-white w-full h-full p-8 md:p-12 relative border border-[#f9d7e5]">
+            <div class="text-center flex flex-col items-center">
+              <h1 class="text-3xl md:text-5xl font-bold text-bubbly-red mb-2 tracking-wide">Lifetime Bestie Award</h1>
+              <p class="text-gray-600 italic mb-6 font-lora">this award is presented to:</p>
+              <h2 class="text-5xl md:text-6xl text-gray-800 font-dancing mb-4 border-b border-gray-300 pb-2 px-12 inline-block">Ashi</h2>
+              <p class="mt-4 text-gray-700 max-w-2xl text-center leading-relaxed font-lora text-sm md:text-base">
+                You are the most precious person I have ever had. I just wanna say thankyou for being into my life listening to all my rants and being there when I needed you the most.
+              </p>
+              <div class="mt-6"><span class="text-4xl">🏅</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute left-2 bottom-8 md:left-12 md:bottom-16 w-32 h-32 z-20 transform -rotate-12">
+          <img src="../Sticker%20%E3%81%AD%E3%81%93%20Sticker%20by%20Japan.gif" alt="Cat Sticker" class="w-full h-full object-contain">
+        </div>
+        
+        <button onclick="nextSlide()" class="absolute right-8 top-1/2 transform -translate-y-1/2 bg-white text-red-500 rounded-full p-3 shadow-lg hover:scale-110 transition-transform z-30 cursor-pointer">➔</button>
+      </div>
+
+      <!-- ================= SLIDE 5: You Are My ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-4 md:p-8 shrink-0">
+        <h1 class="text-4xl md:text-6xl font-bold mb-8 md:mb-12 text-bubbly-red tracking-wide z-10 uppercase text-center">You Are My</h1>
+        
+        <div class="grid grid-cols-3 gap-2 md:gap-8 max-w-4xl w-full items-center justify-center z-10 text-center font-lora text-[#d85558] font-bold text-sm md:text-xl">
+          <div class="flex flex-col gap-6 md:gap-14 items-end pr-2 md:pr-12">
+            <span class="transform rotate-3">bank account</span>
+            <span class="transform -rotate-2">entertainment source</span>
+          </div>
+          <div class="flex justify-center relative">
+            <div class="w-32 h-32 md:w-52 md:h-52 z-20 flex items-center justify-center">
+              <img src="../Sticker%20%E3%81%AD%E3%81%93%20Sticker%20by%20Japan%20(1).gif" alt="Pointing Cat" class="w-full h-full object-contain">
+            </div>
+          </div>
+          <div class="flex flex-col gap-5 md:gap-10 items-start pl-2 md:pl-12">
+            <span class="transform rotate-6">google maps</span>
+            <span class="transform -rotate-3">food/clothes stealer</span>
+            <span class="transform rotate-2">crybaby</span>
+            <span class="transform -rotate-6">bestie by choice</span>
+          </div>
+        </div>
+        
+        <button onclick="nextSlide()" class="absolute right-8 top-1/2 transform -translate-y-1/2 bg-white text-red-500 rounded-full p-3 shadow-lg hover:scale-110 transition-transform z-30 cursor-pointer">➔</button>
+      </div>
+
+      <!-- ================= SLIDE 6: Memories ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-4 md:p-8 shrink-0">
+        <div class="bg-white rounded-xl shadow-xl w-full max-w-4xl p-6 md:p-8 flex flex-col z-10">
+          <h1 class="text-3xl md:text-5xl font-bold mb-4 md:mb-6 text-bubbly-red tracking-wide">Memories</h1>
+          
+          <div class="w-full border-2 border-gray-200 rounded-full px-4 md:px-6 py-2 md:py-3 flex items-center gap-2 md:gap-3 mb-4 md:mb-6 shadow-sm">
+            <span class="text-gray-400 text-lg md:text-xl font-sans font-bold">G</span>
+            <input type="text" value="Moments of us 💗" readonly class="flex-1 outline-none text-gray-700 font-medium text-base md:text-lg bg-transparent">
+          </div>
+          
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white p-2 shadow-lg border border-gray-200 transform -rotate-3">
+              <div class="aspect-square bg-gray-100 overflow-hidden"><img src="../IMG-20251019-WA0008.jpg" alt="Memory 1" class="w-full h-full object-cover"></div>
+            </div>
+            <div class="bg-white p-2 shadow-lg border border-gray-200 transform rotate-2">
+              <div class="aspect-square bg-gray-100 overflow-hidden"><img src="../IMG-20260720-WA0032.jpg" alt="Memory 2" class="w-full h-full object-cover"></div>
+            </div>
+            <div class="bg-white p-2 shadow-lg border border-gray-200 transform -rotate-1">
+              <div class="aspect-square bg-gray-100 overflow-hidden"><img src="../WhatsApp%20Image%202026-07-26%20at%202.10.59%20PM%20(1).jpeg" alt="Memory 3" class="w-full h-full object-cover"></div>
+            </div>
+            <div class="bg-white p-2 shadow-lg border border-gray-200 transform rotate-3">
+              <div class="aspect-square bg-gray-100 overflow-hidden"><img src="../WhatsApp%20Image%202026-07-26%20at%202.10.59%20PM.jpeg" alt="Memory 4" class="w-full h-full object-cover"></div>
+            </div>
+          </div>
+        </div>
+
+        <button onclick="nextSlide()" class="absolute right-8 top-1/2 transform -translate-y-1/2 bg-white text-red-500 rounded-full p-3 shadow-lg hover:scale-110 transition-transform z-30 cursor-pointer">➔</button>
+      </div>
+
+      <!-- ================= SLIDE 7: Final Letter ================= -->
+      <div class="w-[14.285%] h-full flex flex-col items-center justify-center relative p-4 md:p-8 shrink-0">
+        <div class="bg-white/90 backdrop-blur-sm p-6 md:p-12 rounded-xl shadow-lg max-w-4xl w-full relative z-10 border-4 border-white text-left md:text-center">
+          <h2 class="text-xl md:text-3xl font-bold text-gray-800 mb-4 md:mb-6 font-lora">
+            Happy friendshipDay to my forever best friend ❤️
+          </h2>
+          <p class="text-gray-700 text-sm md:text-xl leading-relaxed font-lora mb-4">
+            I'm so grateful to have you in my life. Thank you for being my biggest supporter, my secret keeper, and the one who always knows how to make me smile. From endless talks to silly laughs and every moment in between, life feels brighter because of you.
+          </p>
+          <p class="text-gray-700 text-sm md:text-xl leading-relaxed font-lora">
+            Wishing you all the happiness, love, peace, and success you truly deserve. Never forget how special, strong, and deeply loved you are.
+          </p>
+          <div class="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 w-28 h-28 md:w-48 md:h-48 flex items-center justify-center transform rotate-12 z-20 pointer-events-none">
+            <span class="text-6xl md:text-8xl">💐</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const totalSlides = 7;
+
+    function nextSlide() {
+      if (currentSlide < totalSlides - 1) {
+        currentSlide++;
+        updateSlider();
+      }
+    }
+
+    function updateSlider() {
+      const slider = document.getElementById('slider');
+      slider.style.transform = `translateX(-${currentSlide * (100 / totalSlides)}%)`;
+
+      // Trigger automatic loading bar if slide 3 (index 2) is reached
+      if (currentSlide === 2) {
+        runLoadingBar();
+      }
+    }
+
+    function runLoadingBar() {
+      const bar = document.getElementById('loading-bar');
+      bar.style.width = '0%';
+      let width = 0;
+      const interval = setInterval(() => {
+        if (width >= 100) {
+          clearInterval(interval);
+          setTimeout(() => {
+            currentSlide = 3;
+            updateSlider();
+          }, 600);
+        } else {
+          width += 3;
+          bar.style.width = width + '%';
+        }
+      }, 40);
+    }
+
+    // Generate Background Stars
+    const starsContainer = document.getElementById('stars-container');
+    const colors = ['text-yellow-300', 'text-pink-300', 'text-purple-300', 'text-blue-300'];
+    for (let i = 0; i < 15; i++) {
+      const star = document.createElement('div');
+      star.className = `absolute opacity-60 ${colors[i % colors.length]}`;
+      star.style.top = Math.random() * 80 + 10 + '%';
+      star.style.left = Math.random() * 90 + 5 + '%';
+      star.style.transform = `rotate(${Math.random() * 360}deg)`;
+      star.innerHTML = '★';
+      starsContainer.appendChild(star);
+    }
+  </script>
+</body>
+</html>
